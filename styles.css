@@ -8,3 +8,50 @@
 body {
   font-family: "Montserrat", sans-serif;
 }
+
+.option-container {
+  height: 50px;
+  width: 500px;
+  background-color: yellow;
+}
+/*making 2 different classes for destroyer*/
+.destroyer {
+  background-color: red;
+}
+.submarine {
+  background-color: blue;
+}
+.cruiser {
+  background-color: purple;
+}
+.carrier {
+  background-color: green;
+}
+.battleship {
+  background-color: orangered;
+}
+.destroyer-preview {
+  width: 10px;
+  height: 10px;
+  margin: 3px;
+}
+.submarine-preview {
+  width: 30px;
+  height: 10px;
+  margin: 3px;
+}
+.cruiser-preview {
+  width: 20px;
+  height: 10px;
+  margin: 3px;
+}
+.carrier-preview {
+  width: 40px;
+  height: 10px;
+  margin: 3px;
+}
+.battleship-preview {
+  width: 30px;
+  height: 10px;
+  margin: 3px;
+}
